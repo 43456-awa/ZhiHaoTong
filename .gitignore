@@ -38,3 +38,10 @@ temp/
 # Large data files (keep demo data if small)
 # *.xls
 # *.xlsx
+
+# Competition materials (local only, not for GitHub)
+智号通_商业计划书.docx
+智号通_路演PPT.pptx
+智号通_路演演讲稿.md
+gen_bp.py
+gen_ppt.py
