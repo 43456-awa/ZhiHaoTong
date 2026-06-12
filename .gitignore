@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Temp files
+_uploaded*
+*.tmp
+temp/
+
+# Sensitive - API keys
+# .env files should never be committed
+.env
+.env.local
+
+# Large data files (keep demo data if small)
+# *.xls
+# *.xlsx
